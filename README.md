@@ -13,7 +13,8 @@ one in the cloud, or one running on your own machine.
 <a href="https://lume.computer/download"><b>Download for Windows</b></a> ·
 <a href="https://work.lume.computer">Open in your browser</a> ·
 <a href="https://lume.computer/docs">Docs</a> ·
-<a href="https://lume.computer/changelog">Changelog</a>
+<a href="https://lume.computer/changelog">Changelog</a> ·
+<a href="https://discord.gg/AJH3sWv8je">Discord</a>
 </p>
 
 ---
@@ -41,6 +42,7 @@ the same agent on your computer.
 
 Lume itself is not open source. This repository is where you can follow the project and talk to us:
 
+- Chat with the team and other users: [Discord](https://discord.gg/AJH3sWv8je).
 - Bugs and ideas: [open an issue](../../issues/new).
 - Questions and what you built with Lume: [Discussions](../../discussions).
 - What changed in each release: [lume.computer/changelog](https://lume.computer/changelog).
