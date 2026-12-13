@@ -1,49 +1,46 @@
 <p align="center">
-<img src="assets/1-banner.jpg" alt="Lume — One agent. Everywhere you work." width="100%">
+<a href="https://lume.computer"><img src="assets/1-banner.jpg" alt="Lume — Give Lume the task. It does the work on your computer." width="100%"></a>
 </p>
 
-<h1 align="center">Lume</h1>
+<h3 align="center">Give Lume the task. It does the work on your computer.</h3>
 
 <p align="center">
-<b>One agent. Everywhere you work.</b><br>
-An AI agent on its own engine, written in Rust.
+Lume plans, edits, runs and checks the work in your projects, with the model you choose:<br>
+one in the cloud, or one running on your own machine.
 </p>
 
 <p align="center">
-<a href="https://lume.computer">Website</a> ·
+<a href="https://lume.computer/download"><b>Download for Windows</b></a> ·
+<a href="https://work.lume.computer">Open in your browser</a> ·
 <a href="https://lume.computer/docs">Docs</a> ·
 <a href="https://lume.computer/changelog">Changelog</a>
 </p>
 
 ---
 
-## What is Lume
+## One task, wherever you are
 
-Lume is an AI agent that works with you in the places you already use. It runs on one engine of its own, so the
-same agent, with the same tools and the same memory of your task, is there wherever you open it.
+Start a task at your desk and follow it from the next room or the train. Every Lume app shows the same tasks, run by
+the same agent on your computer.
 
-| Where | What you get |
+| | |
 | --- | --- |
-| **Lume IDE** | A code editor with the agent built in. |
-| **Lume Work** | A workbench for tasks: research, documents, data, design. In a window or in the browser. |
-| **Terminal** | `lume` on the command line. |
-| **Phone** | Android and iPhone apps, paired with your computer. |
+| **Lume IDE** | Start it from the editor, next to your code. |
+| **Lume Work** | The window for tasks, projects and files. It comes with the editor. |
+| **In a browser** | Lume Work at [work.lume.computer](https://work.lume.computer), from any computer you sign in on. |
+| **In a terminal** | `lume` in any shell, keyboard only. |
+| **On your phone** | Lume Work in the phone's browser today. Android and iPhone apps are on the way. |
 
-## Why it is different
+## Any model, kept on track
 
-- **Its own engine.** Not a wrapper around someone else's runtime: the core is written in Rust from scratch.
-- **One agent, every place.** Start a task in the IDE, check on it from your phone, finish it in the terminal.
-- **Built in the open.** Releases, notes and plans are posted here and on the website.
+- **A model on your computer.** Through Ollama: the agent's requests go to the model on your machine and use none of your credits.
+- **Your own key.** The agent's requests go straight to your provider, on your key.
+- **Or one of ours.** Pick a hosted model per task; you pay only for the one you picked.
 
-## Get it
+## This repository
 
-Downloads and plans: **[lume.computer](https://lume.computer)**.
-
-## Talk to us
+Lume itself is not open source. This repository is where you can follow the project and talk to us:
 
 - Bugs and ideas: [open an issue](../../issues/new).
-- Questions and showcase: [Discussions](../../discussions).
-
----
-
-<p align="center"><sub>© 2026 Lume</sub></p>
+- Questions and what you built with Lume: [Discussions](../../discussions).
+- What changed in each release: [lume.computer/changelog](https://lume.computer/changelog).
