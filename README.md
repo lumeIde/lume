@@ -17,7 +17,19 @@ one in the cloud, or one running on your own machine.
 <a href="https://discord.gg/AJH3sWv8je">Discord</a>
 </p>
 
+<p align="center">
+<img src="assets/5-how-it-works.gif" alt="Lume in the editor: it searches the code, reads files, creates RevenueChart.tsx, runs the tests and opens the preview" width="100%">
+</p>
+
 ---
+
+## How it works
+
+<img src="assets/4-how-it-works.jpg" alt="How Lume works: give Lume the task, it does the work, you check the result" width="100%">
+
+1. **Give Lume the task.** Write what you need in plain words, in the editor, the Work window, the browser or the terminal.
+2. **It does the work.** Lume plans, searches, reads your code, edits files and runs the tests, step by step.
+3. **You check the result.** See the change working in the preview, look at the diff and keep it or undo it.
 
 ## One task, wherever you are
 
@@ -37,6 +49,10 @@ the same agent on your computer.
 - **A model on your computer.** Through Ollama: the agent's requests go to the model on your machine and use none of your credits.
 - **Your own key.** The agent's requests go straight to your provider, on your key.
 - **Or one of ours.** Pick a hosted model per task; you pay only for the one you picked.
+
+Smaller models slip: a path that does not exist, a tool called with broken arguments, the same step twice. Lume's engine
+sees the slip as it happens and tells the model what went wrong and what to do instead, so a model that runs on your own
+computer finishes the task.
 
 ## This repository
 
