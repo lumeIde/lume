@@ -1,5 +1,5 @@
 <p align="center">
-<img src="assets/banner.png" alt="Lume — One agent. Everywhere you work." width="100%">
+<img src="assets/1-banner.jpg" alt="Lume — One agent. Everywhere you work." width="100%">
 </p>
 
 <h1 align="center">Lume</h1>
