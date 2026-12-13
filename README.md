@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://lume.computer"><img src="assets/1-banner.jpg" alt="Lume — Give Lume the task. It does the work on your computer." width="100%"></a>
+<a href="https://lume.computer"><img src="assets/1-banner.jpg?v=2" alt="Lume — Give Lume the task. It does the work on your computer." width="100%"></a>
 </p>
 
 <h3 align="center">Give Lume the task. It does the work on your computer.</h3>
